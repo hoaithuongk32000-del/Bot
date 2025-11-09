@@ -1,0 +1,20 @@
+{
+    "996739045109538876": {
+        "overall": 36,
+        "ip": 7,
+        "ghostping": 2,
+        "custom-raid": 11,
+        "spoof-message": 9,
+        "a-raid": 3,
+        "say": 4
+    },
+    "1132936094934118421": {
+        "overall": 43,
+        "custom-raid": 29,
+        "spoof-message": 4,
+        "ip": 4,
+        "a-raid": 3,
+        "say": 1,
+        "ghostping": 2
+    }
+}
